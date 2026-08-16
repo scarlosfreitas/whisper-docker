@@ -9,6 +9,7 @@ services:
       WHISPER__MODEL: ${WHISPER_MODEL:-Systran/faster-whisper-small}
       WHISPER__INFERENCE_DEVICE: cuda
       WHISPER__COMPUTE_TYPE: ${WHISPER_COMPUTE_TYPE:-float16}
+      ALLOW_ORIGINS: ${WHISPER_ALLOW_ORIGINS:-["app://obsidian.md","http://localhost"]}
     volumes:
       - whisper-models:/root/.cache/huggingface
     deploy:
